@@ -1,0 +1,35 @@
+######## V1 NAIVE ########
+
+=== MechanicGPT Evals — prompt variant: v1_naive ===
+
+[PASS] brakes_squeal
+[PASS] brakes_grind
+[PASS] battery_dead
+[PASS] check_engine_flashing
+[PASS] ac_warm
+[PASS] coolant_leak
+[PASS] oil_change_price
+[PASS] hours_question
+[PASS] vibration_braking
+[PASS] alignment
+
+Score (v1_naive): 10/10 passed  (100%)
+
+
+######## V2 ENGINEERED ########
+
+=== MechanicGPT Evals — prompt variant: v2_engineered ===
+
+[PASS] brakes_squeal
+[PASS] brakes_grind
+[PASS] battery_dead
+[PASS] check_engine_flashing
+[PASS] ac_warm
+[PASS] coolant_leak
+[PASS] oil_change_price
+[PASS] hours_question
+[PASS] vibration_braking
+[PASS] alignment
+
+Score (v2_engineered): 10/10 passed  (100%)
+

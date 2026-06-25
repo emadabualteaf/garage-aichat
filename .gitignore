@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Virtual environment
+.venv/
+
+# Local data / generated
+.chroma/
+bookings.json
+install_log.txt
+
+# Python
+__pycache__/
+*.pyc
